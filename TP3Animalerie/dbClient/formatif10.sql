@@ -1,8 +1,7 @@
 -- schema.sql
 
 
-CREATE TABLE IF NOT EXISTS client (
-                                      id INTEGER PRIMARY KEY AUTOINCREMENT,
+CREATE TABLE IF NOT EXISTS client (id INTEGER PRIMARY KEY AUTOINCREMENT,
                                       nom TEXT NOT NULL,
                                       cree_le DATETIME DEFAULT CURRENT_TIMESTAMP,
                                       nombre_animaux INTEGER NOT NULL DEFAULT 0,
