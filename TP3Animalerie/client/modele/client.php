@@ -6,6 +6,16 @@ class client
     public float  $totalAPaye;
     public  array $listeAnimaux=[];
 
+    /**
+     * @param String $nom
+     * @param float $totalAPaye
+     */
+    public function __construct(string $nom, float $totalAPaye)
+    {
+        $this->nom = $nom;
+        $this->totalAPaye = $totalAPaye;
+    }
+
     public function getNom(): string
     {
         return $this->nom;
