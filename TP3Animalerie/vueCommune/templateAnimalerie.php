@@ -17,7 +17,7 @@ function templateAnimalerie(callable $corps, array $donnees){
 
     <!--    pied de page-->
     <footer>Cégep limoilou TP3 Animalerie </br>
-        <?= $donnees['titre'] ?></br>
+        <?= $donnees['nom'] ?></br>
 
         <a href="http://localhost:81/index.php/animal/affiche-animal">affichage animal  </a></br>
         <a href="http://localhost:81/index.php/animal/ajout-animal">Ajout animal</a>
